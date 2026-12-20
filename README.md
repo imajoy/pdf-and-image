@@ -48,7 +48,7 @@ Free to download and use. You may not sell, modify, repackage or reverse enginee
 
 ## Contact
 
-Questions: [ajoy@wrapline.in](mailto:ajoy@wrapline.in)
+Questions: [support@wrapline.in](mailto:support@wrapline.in)
 Security problems: see [SECURITY](SECURITY.md)
 
 ## Third-party notices

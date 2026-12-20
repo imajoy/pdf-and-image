@@ -46,4 +46,4 @@ This license ends at once if you break any of these terms. You must then stop us
 
 These terms are governed by the laws of India, and the courts of India have jurisdiction, unless the law where you live requires otherwise.
 
-Contact: ajoy@wrapline.in
+Contact: support@wrapline.in

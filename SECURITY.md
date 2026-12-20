@@ -2,7 +2,7 @@
 
 ## Reporting a problem
 
-Found a security problem? Please email **[ajoy@wrapline.in](mailto:ajoy@wrapline.in)** with:
+Found a security problem? Please email **[support@wrapline.in](mailto:support@wrapline.in)** with:
 
 - what you found
 - the steps to see it
