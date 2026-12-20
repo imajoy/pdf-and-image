@@ -44,7 +44,7 @@ Needs Android 10 or newer. All builds are on the [Releases](https://github.com/i
 
 ## License
 
-Free to download and use. You may not sell, modify, repackage or reverse engineer it. Read the full [LICENSE](LICENSE). Breaking these terms can lead to legal action.
+Free to download and use. You may not sell, modify, repackage or reverse engineer it. Read the full [LICENSE](LICENSE.md). Breaking these terms can lead to legal action.
 
 ## Contact
 
