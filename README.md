@@ -24,3 +24,7 @@ To install: open the downloaded file on your phone and allow "Install unknown ap
 Free to download and use. You may not sell, modify, repackage or reverse engineer it. See [LICENSE](LICENSE). Breaking these terms can lead to legal action.
 
 Contact: ajoy@wrapline.in
+
+## Third-party notices
+
+The optional text-reading pack uses PP-OCR models from PaddleOCR (as packaged by RapidOCR), licensed under the Apache License 2.0.
