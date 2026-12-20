@@ -39,7 +39,7 @@ Needs Android 10 or newer. All builds are on the [Releases](https://github.com/i
 ## Privacy
 
 - Your files stay on your phone and are never uploaded.
-- No accounts, no ads, no tracking.
+- No accounts and no tracking. Any promotion is Wrapline's own and quiet: no pop-ups, no irritating ads, no third-party ad networks.
 - The only download is the optional text-reading pack, and only when you choose it. Nothing about you or your files is sent.
 
 ## License
