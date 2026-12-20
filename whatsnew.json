@@ -1,0 +1,41 @@
+{
+  "app": "PDF & Image",
+  "latest": 4,
+  "notes": [
+    {
+      "build": 4,
+      "date": "2026-12-20",
+      "title": "Update notice",
+      "items": [
+        "The app now tells you when a new version is available, with a one-tap Update button."
+      ]
+    },
+    {
+      "build": 3,
+      "date": "2026-12-20",
+      "title": "Cleaner scans and text reading",
+      "items": [
+        "New Clean option in the editor removes shadows and whitens paper.",
+        "Make PDFs searchable, or turn scans into editable Word text (one-time optional download).",
+        "Settings has an Extra quality pack row and a mobile data switch."
+      ]
+    },
+    {
+      "build": 2,
+      "date": "2026-12-20",
+      "title": "Sharper files under big size limits",
+      "items": [
+        "When the size limit is much bigger than needed, the app now saves a sharper file."
+      ]
+    },
+    {
+      "build": 1,
+      "date": "2026-12-20",
+      "title": "First public release",
+      "items": [
+        "Convert PDF to JPG, PNG, PDF or Word, with a size limit in KB.",
+        "Crop, enhance, sign, scan, merge and lock PDFs."
+      ]
+    }
+  ]
+}
