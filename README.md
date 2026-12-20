@@ -19,6 +19,10 @@ Convert, crop, scan, merge and lock PDFs and photos. Free and works offline.
 - Lock and unlock PDFs
 - Light and dark mode
 
+## Privacy
+
+We collect no data. Your files stay on your phone. No irrelevant or irritating ads.
+
 ## Install
 
 Open the downloaded file on your Android phone and allow installing from your browser if asked. Needs Android 10 or newer.
