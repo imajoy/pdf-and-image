@@ -1,7 +1,17 @@
 {
   "app": "PDF & Image",
-  "latest": 8,
+  "latest": 9,
   "notes": [
+    {
+      "build": 9,
+      "date": "2026-12-20",
+      "title": "Update inside the app",
+      "items": [
+        "Updates now download inside the app and keep going in the background.",
+        "When a new version is out, a pop-up at the bottom asks you to update before you continue.",
+        "Install the update with one tap from the app."
+      ]
+    },
     {
       "build": 8,
       "date": "2026-12-20",
