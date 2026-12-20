@@ -1,7 +1,18 @@
 {
   "app": "PDF & Image",
-  "latest": 4,
+  "latest": 5,
   "notes": [
+    {
+      "build": 5,
+      "date": "2026-12-20",
+      "title": "Easier text pack",
+      "items": [
+        "Settings has a Download button for the extra quality pack, with a progress ring and a tick when done.",
+        "Downloads on mobile data are now on by default and can be turned off in Settings.",
+        "Switches in Settings change only when you tap the switch.",
+        "The editor shows a small message when the text pack is not installed yet."
+      ]
+    },
     {
       "build": 4,
       "date": "2026-12-20",
