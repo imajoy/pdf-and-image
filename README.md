@@ -1,8 +1,8 @@
 <div align="center">
 
-# PDF & Image
+# PDF & Image – Free Offline PDF Converter for Android
 
-Convert, crop, scan, merge and lock PDFs and photos. Free and works offline.
+Convert PDF to JPG, PNG and Word, compress a PDF or photo to a size in KB, scan documents, merge PDFs and lock PDFs with a password. Free, works offline, no sign-up.
 
 [![Download APK](https://img.shields.io/badge/Download-Android%20APK-D92D20?style=for-the-badge&logo=android&logoColor=white)](https://github.com/imajoy/pdf-and-image/releases/latest/download/PDF-and-Image.apk)
 
@@ -12,11 +12,12 @@ Convert, crop, scan, merge and lock PDFs and photos. Free and works offline.
 
 ## Features
 
-- Convert PDFs to JPG, PNG, PDF or Word
+- Convert PDF to JPG, PNG, PDF or Word
+- Compress a PDF or photo to an exact size in KB
 - Crop, enhance and sign
-- Scan with the camera
+- Scan documents and ID cards with the camera
 - Merge PDFs and reorder pages
-- Lock and unlock PDFs
+- Lock and unlock PDFs with a password
 - Light and dark mode
 
 ## Privacy
