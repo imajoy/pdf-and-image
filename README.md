@@ -1,30 +1,58 @@
+<div align="center">
+
 # PDF & Image
 
-A small Android app by [Wrapline](https://wrapline.in) to view, convert, crop, scan, merge and lock PDFs and photos. It works offline and collects nothing from you.
+**Convert, crop, scan, merge and lock your PDFs and photos.**
+Free. Works offline. Collects nothing from you.
 
-## Download
+[![Download APK](https://img.shields.io/badge/Download-Android%20APK-D92D20?style=for-the-badge&logo=android&logoColor=white)](https://github.com/imajoy/pdf-and-image/releases/latest/download/PDF-and-Image.apk)
 
-**[Download the latest APK](https://github.com/imajoy/pdf-and-image/releases/latest/download/PDF-and-Image.apk)**
+![Android 10+](https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white)
+![Price](https://img.shields.io/badge/Price-Free-D92D20)
+![Offline](https://img.shields.io/badge/Works-Offline-444)
+![By Wrapline](https://img.shields.io/badge/By-Wrapline-111)
 
-Or open the [Releases](https://github.com/imajoy/pdf-and-image/releases) page and take **PDF-and-Image.apk** from the newest release.
+</div>
 
-To install: open the downloaded file on your phone and allow "Install unknown apps" for your browser if Android asks. Needs Android 10 or newer.
+---
 
 ## What it does
 
-- Convert PDFs to JPG, PNG, PDF or Word, with a size limit in KB
-- Crop, enhance and sign
-- Scan papers and ID cards with the camera
-- Merge PDFs and reorder pages
-- Lock and unlock PDFs with a password
-- Light and dark mode
+| | |
+|---|---|
+| **Convert** | PDF to JPG, PNG, PDF or Word, with an exact size limit in KB |
+| **Edit** | Crop, enhance, sign, and a Clean mode that removes shadows from scans |
+| **Scan** | Papers and ID cards with the camera, edges found automatically |
+| **Merge** | Combine PDFs and drag pages into the order you want |
+| **Lock** | Add or remove a password on a PDF |
+| **Read text** | Optional: make scans searchable or editable in Word (extra download, once) |
+| **Look** | Light and dark mode, smooth and quick on low-end phones |
+
+## Install
+
+1. Tap **Download APK** above on your Android phone.
+2. Open the downloaded file.
+3. If Android asks, allow **Install unknown apps** for your browser.
+
+Needs Android 10 or newer. All builds are on the [Releases](https://github.com/imajoy/pdf-and-image/releases) page, and a new download installs over the old one and keeps your settings.
+
+## Privacy
+
+- Your files stay on your phone and are never uploaded.
+- No accounts, no ads, no tracking.
+- The only download is the optional text-reading pack, and only when you choose it. Nothing about you or your files is sent.
 
 ## License
 
-Free to download and use. You may not sell, modify, repackage or reverse engineer it. See [LICENSE](LICENSE). Breaking these terms can lead to legal action.
+Free to download and use. You may not sell, modify, repackage or reverse engineer it. Read the full [LICENSE](LICENSE). Breaking these terms can lead to legal action.
 
-Contact: ajoy@wrapline.in
+## Contact
+
+Questions: [ajoy@wrapline.in](mailto:ajoy@wrapline.in)
+Security problems: see [SECURITY](SECURITY.md)
 
 ## Third-party notices
 
 The optional text-reading pack uses PP-OCR models from PaddleOCR (as packaged by RapidOCR), licensed under the Apache License 2.0.
+
+<div align="center"><sub>Made by Ajoy Pal at <a href="https://wrapline.in">Wrapline</a></sub></div>
