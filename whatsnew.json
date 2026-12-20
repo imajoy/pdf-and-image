@@ -1,7 +1,18 @@
 {
   "app": "PDF & Image",
-  "latest": 5,
+  "latest": 6,
   "notes": [
+    {
+      "build": 6,
+      "date": "2026-12-20",
+      "title": "Copy text and steadier scans",
+      "items": [
+        "New Copy text button in the editor reads the text on a page so you can copy or share it.",
+        "Scanning stays steady with a little hand shake, and the photo waits for the shake to settle.",
+        "A phone notification tells you when a new version is out, with a switch in Settings.",
+        "Settings shows the build number."
+      ]
+    },
     {
       "build": 5,
       "date": "2026-12-20",
